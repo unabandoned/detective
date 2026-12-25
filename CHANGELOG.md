@@ -5,6 +5,13 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 ## x.y.z - unreleased
 * update acorn-node to 1.8.2 (make use of acorn 7.x)
 
+## [5.2.10](https://github.com/unabandoned/detective/compare/detective-v5.2.9...detective-v5.2.10) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#49](https://github.com/unabandoned/detective/issues/49)) ([8830068](https://github.com/unabandoned/detective/commit/8830068d803b4dc8c8a79547d0fcfcc6818e59db))
+
 ## [5.2.9](https://github.com/unabandoned/detective/compare/detective-v5.2.8...detective-v5.2.9) (2026-12-25)
 
 

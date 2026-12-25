@@ -1,6 +1,6 @@
 {
   "name": "@unabandoned/detective",
-  "version": "5.2.9",
+  "version": "5.2.10",
   "files": [
     "index.js",
     "bin"
